@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "RPC Command Monitor",
+  "version": "1.0.0",
+  "description": "Отображает RPC-команды из заголовков в отдельной вкладке DevTools",
+  "devtools_page": "devtools.html",
+  "permissions": [],
+  "host_permissions": ["<all_urls>"],
+  "icons": {
+    "16": "icon16.png"
+  }
+}

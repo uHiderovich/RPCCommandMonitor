@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RPC Commands</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+    <div class="toolbar">
+        <input type="text" id="filterInput" class="filter-input" placeholder="Фильтр по команде...">
+        <span style="flex:1"></span>
+        <span id="stats" class="stats">Записей: 0</span>
+    </div>
+
+    <div class="table-container">
+        <table id="requests-table">
+            <thead>
+                <tr>
+                    <th>RPC Command</th>
+                    <th>Заголовки</th>
+                    <th>Полезная нагрузка</th>
+                    <th>Ответ</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+                <!-- Записи будут добавляться сюда -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="panel.js"></script>
+</body>
+</html>
